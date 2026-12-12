@@ -17,7 +17,7 @@ The War Council is in preview. Built at [mindX](https://mindx.pythai.net) by
 | Go to | For |
 |---|---|
 | **[mastermind.pythai.net](https://mastermind.pythai.net)** | the War Council |
-| [mindX Boardroom](https://mindx.pythai.net/boardroom) | council deliberation |
+| [mindX](https://mindx.pythai.net) | the system behind it |
 | [AgenticPlace](https://agenticplace.pythai.net) | the agent marketplace |
 | [mastermind](https://github.com/mastermindML/mastermind) | the code: agent creation for controlled agency using aGLM, BDI and RAGE |
 | [MASTERMIND GPT](https://chatgpt.com/g/g-NO8ax8aMU-mastermind) | MASTERMIND in conversation |
