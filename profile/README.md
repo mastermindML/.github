@@ -1,5 +1,5 @@
 <p align="center">
-  <a href="https://mastermind.pythai.net"><img src="https://github.com/mastermindML.png?size=400" width="180" alt="MASTERMIND"></a>
+  <a href="https://mastermind.pythai.net"><img src="graphics/war-council-gold.jpg" width="280" alt="Gold emblem of the mindX War Council"></a>
 </p>
 
 <h1 align="center"><a href="https://mastermind.pythai.net">MASTERMIND</a></h1>
@@ -11,7 +11,24 @@
 Name the move you are considering: an investment, a partnership, a deployment, an exit. The council takes it through the
 13 chapters, each asking its own question, and returns one verdict: **WAGE**, **SUBDUE**, **HOLD** or **WITHDRAW**.
 
-The War Council is in preview. Built at [mindX](https://mindx.pythai.net) by
+MASTERMIND is the orchestrator inside mindX. It reasons with beliefs, desires and intentions (BDI): what is known, what is
+wanted, and what will be done about it.
+
+<a href="https://mastermind.pythai.net"><img src="graphics/seven-soldiers.jpg" alt="The Seven Soldiers, the officers of the mindX Boardroom"></a>
+
+| Who | What they do |
+|---|---|
+| **War Council** | Advises. Ten officers study a negotiation separately, then report together. Disagreement stays in the report. |
+| **MASTERMIND** | Orchestrates. Chooses the officers, gives them the case and collects their answers. |
+| **Boardroom** | Decides for mindX, by vote. |
+| **Dojo** | Settles. Weighs votes and keeps a [public record](https://mindx.pythai.net/dojo/standings). |
+| **You** | Decide for yourself. The council recommends and never acts for you. |
+
+The council and mindX sit in two rooms on purpose. To mindX, the War Council is an outside client that looks for every
+advantage, so mindX must price it, limit it and check its signature.
+
+The War Council is in preview. The 13 chapters are open today. The ten-officer council is built and being tested; it is
+not open yet, and its code stays private until release. Built at [mindX](https://mindx.pythai.net) by
 [Professor Codephreak](https://github.com/Professor-Codephreak), powered by the DeltaVerse engine.
 
 | Go to | For |
@@ -20,6 +37,7 @@ The War Council is in preview. Built at [mindX](https://mindx.pythai.net) by
 | [mindX](https://mindx.pythai.net) | the system behind it |
 | [AgenticPlace](https://agenticplace.pythai.net) | the agent marketplace |
 | [mastermind](https://github.com/mastermindML/mastermind) | the code: agent creation for controlled agency using aGLM, BDI and RAGE |
+| [polyglotAGI](https://github.com/mastermindML/polyglotAGI) | an ongoing project for complete coding in every language, with skills by industry |
 | [MASTERMIND GPT](https://chatgpt.com/g/g-NO8ax8aMU-mastermind) | MASTERMIND in conversation |
 | [MRMIND collection](https://opensea.io/collection/mrmind) | the MASTERMIND lineage, on Polygon |
 
