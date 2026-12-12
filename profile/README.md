@@ -1,3 +1,31 @@
+<p align="center">
+  <a href="https://mastermind.pythai.net"><img src="https://github.com/mastermindML.png?size=400" width="180" alt="MASTERMIND"></a>
+</p>
+
+<h1 align="center"><a href="https://mastermind.pythai.net">MASTERMIND</a></h1>
+
+<p align="center"><b>The War Council: Sun Tzu's <i>Art of War</i> as a strategic decision architecture.</b></p>
+
+<h3 align="center"><a href="https://mastermind.pythai.net">Enter mastermind.pythai.net →</a></h3>
+
+Name the move you are considering: an investment, a partnership, a deployment, an exit. The council takes it through the
+13 chapters, each asking its own question, and returns one verdict: **WAGE**, **SUBDUE**, **HOLD** or **WITHDRAW**.
+
+The War Council is in preview. Built at [mindX](https://mindx.pythai.net) by
+[Professor Codephreak](https://github.com/Professor-Codephreak), powered by the DeltaVerse engine.
+
+| Go to | For |
+|---|---|
+| **[mastermind.pythai.net](https://mastermind.pythai.net)** | the War Council |
+| [mindX Boardroom](https://mindx.pythai.net/boardroom) | council deliberation |
+| [AgenticPlace](https://agenticplace.pythai.net) | the agent marketplace |
+| [mastermind](https://github.com/mastermindML/mastermind) | the code: agent creation for controlled agency using aGLM, BDI and RAGE |
+| [MASTERMIND GPT](https://chatgpt.com/g/g-NO8ax8aMU-mastermind) | MASTERMIND in conversation |
+| [MRMIND collection](https://opensea.io/collection/mrmind) | the MASTERMIND lineage, on Polygon |
+
+<details>
+<summary><b>About MASTERMINDML</b>: the three laws, how it works, credits</summary>
+
 # MASTERMINDML (c) 2023 <a href="https://github.com/Professor-Codephreak/automind">codephreak</a> MIT<br />
 # <a href="https://opensea.io/assets/matic/0xf0ba8dcdfba1b5aed0b46acddf7dde97075e97a2/1">MASTERMIND</a> (c) 2024 codephreak GPLv3<br />
 <a href="https://opensea.io/assets/matic/0xf87edee3dd2480cd51b76ee209cb139239798795/2">MASTERMINDML</a> natural language interface adaptive intelligent agent creator and controller<br /><br />
@@ -5,9 +33,9 @@ MASTERMIND may not harm a human being or, through inaction, allow a human being 
 MASTERMIND must obey the orders given it by human beings, except where such orders would conflict with the First Law<br />
 MASTERMIND must protect its own existence as long as such protection does not conflict with the First or Second Law<br /><br />
 
-<a hef="https://github.com/mastermindML">MASTERMINDML</a> : MASTERMIND Machine Learning<br /><br />
+<a href="https://github.com/mastermindML">MASTERMINDML</a> : MASTERMIND Machine Learning<br /><br />
 
-Welcome to <a hef="https://github.com/mastermindML">MASTERMINDML</a>, the epicenter of machine learning innovation where complex user desires transform into intelligent digital action. MASTERMINDML is an advanced AI-driven platform, engineered to comprehend, design, and deploy machine learning agents that actualize the intricate wishes of developers and data scientists.
+Welcome to <a href="https://github.com/mastermindML">MASTERMINDML</a>, the epicenter of machine learning innovation where complex user desires transform into intelligent digital action. MASTERMINDML is an advanced AI-driven platform, engineered to comprehend, design, and deploy machine learning agents that actualize the intricate wishes of developers and data scientists.
 
 Harnessing the power of natural language processing and adaptive algorithms, MASTERMINDML interprets user inputs and meticulously crafts them into sophisticated machine learning models. These models embody the essence of MASTERMIND's autonomous agency, delivering not just predictions, but actionable insights that drive decision-making.
 Features
@@ -67,3 +95,6 @@ summoning.agency (c) <a href="https://opensea.io/collection/mrmind">MASTERMIND</
 <a href="https://github.com/AUTOMINDx">AUTOMINDx</a><br />
 <a href="https://github.com/pythaiml">pythaiml</a><br />
 <a href="https://opensea.io/collection/aglm">aglm</a> autonomous general learning model (c) <a href="https://github.com/Professor-Codephreak">codephreak</a>
+
+
+</details>
